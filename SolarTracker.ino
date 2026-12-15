@@ -126,7 +126,13 @@ void loop()
     
   else if (LeftAverage == RightAverage)
    Horizontal.write(ServoHorizontal);
-   
+
+  // Actually move the horizontal servo whenever it was adjusted above.
+  // Previously Horizontal.write() was only reached when LeftAverage ==
+  // RightAverage, so ServoHorizontal changed but the servo never moved.
+  if (LeftAverage != RightAverage)
+   Horizontal.write(ServoHorizontal);
+
   }
    delay(DelayTime);
 }
