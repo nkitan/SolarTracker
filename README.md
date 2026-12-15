@@ -14,3 +14,7 @@ Connections
 
 Connect the LDR's to 4 individual analog inputs on the arduino ( in this case, they are pins 0,1,2,3 )
 Connect the two servos to pins 9 and 10
+
+## License
+
+MIT — see [LICENSE](LICENSE).
